@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Для Эльвиры ✨</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Particle canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-orb orb1"></div>
+    <div class="hero-bg-orb orb2"></div>
+    <div class="hero-bg-orb orb3"></div>
+
+    <div class="hero-inner">
+      <div class="hero-text" data-aos="fade-up">
+        <span class="hero-eyebrow">
+          <span class="dot"></span> специально для тебя
+        </span>
+        <h1 class="hero-title">
+          <span class="title-line" data-text="Эльвира">Эльвира</span>
+        </h1>
+        <p class="hero-sub">Я просто хотел сказать хое чтооо важное...</p>
+        <a href="#about" class="hero-btn">
+          <span>Читать дальше</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-photo-wrap" data-aos="fade-left" data-aos-delay="200">
+        <img src="mya.png" alt="Эльвира" class="hero-main-img" />
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-label" data-aos="fade-up"></div>
+      <h2 class="about-title" data-aos="fade-up" data-aos-delay="100">
+        Ты реально<br /><em>особенная</em>
+      </h2>
+
+      <div class="cards-grid">
+        <div class="glass-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="glass-card-glow"></div>
+          <div class="card-emoji"></div>
+          <h3></h3>
+          <p>Если реально тоо ты действительно очень красивая и с тобой приятно общаться</p>
+        </div>
+        <div class="glass-card" data-aos="fade-up" data-aos-delay="120">
+          <div class="glass-card-glow"></div>
+          <div class="card-emoji"></div>
+          <h3></h3>
+          <p>Xоть мы и не много общаемся ноо c тобой очень приятно общаться,очущается комфорт</p>
+        </div>
+        <div class="glass-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="glass-card-glow"></div>
+          <div class="card-emoji"></div>
+          <h3></h3>
+          <p>Хотелось бы дальше продолжать с тобоой общаться</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-inner">
+      <div class="about-label" data-aos="fade-up">бляя</div>
+      <h2 class="about-title" data-aos="fade-up" data-aos-delay="100">
+        Ну ты же реально<br /><em>красотка</em> 
+      </h2>
+
+      <div class="gallery-grid">
+        <!-- большое фото слева -->
+        <div class="g-item g-big" data-aos="fade-right">
+          <div class="g-img-wrap">
+            <img src="photo2.jpg" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="photo-stub"></div>
+          </div>
+          <div class="g-overlay"><span></span></div>
+        </div>
+        <!-- два фото справа -->
+        <div class="g-item" data-aos="fade-left" data-aos-delay="100">
+          <div class="g-img-wrap">
+            <img src="photo3.jpg" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="photo-stub"></div>
+          </div>
+          <div class="g-overlay"><span></span></div>
+        </div>
+        <div class="g-item" data-aos="fade-left" data-aos-delay="200">
+          <div class="g-img-wrap">
+            <img src="photo4.jpg" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="photo-stub"></div>
+          </div>
+          <div class="g-overlay"><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FINAL ========== -->
+  <section class="final" id="final">
+    <div class="final-orb f-orb1"></div>
+    <div class="final-orb f-orb2"></div>
+    <div class="final-inner" data-aos="zoom-in">
+      <div class="heart-wrap">
+        <div class="heart-pulse"></div>
+        <div class="heart-ring hr1"></div>
+        <div class="heart-ring hr2"></div>
+        <div class="heart-ring hr3"></div>
+      </div>
+      <h2 class="final-title">Просто знай и помни что я делал это с душой</h2>
+      <p class="final-text">
+        <br />
+         
+      </p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
